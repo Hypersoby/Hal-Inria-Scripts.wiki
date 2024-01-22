@@ -1,3 +1,3 @@
-1.0.52
+1.0.53
 ======================================================
 Prise en compte des "nouveau widget" propre de l'Inria.
